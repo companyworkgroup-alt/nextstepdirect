@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="el"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NEXTSTEPDIRECT | Υπηρεσίες κούριερ στην Αθήνα</title>
-<meta name="description" content="Παραλαβή, μεταφορά και παράδοση δεμάτων. Επικοινωνήστε με τη NEXTSTEPDIRECT στη Γερανίου 47, Αθήνα, για τη διαδρομή και το κόστος της αποστολής σας.">
+<title>NEXTSTEPDIRECT | Προσωρινή απασχόληση και στελέχωση επιχειρήσεων</title>
+<meta name="description" content="NEXTSTEPDIRECT στην Αθήνα. Επικοινωνήστε για προσωρινή στελέχωση της επιχείρησής σας ή για ευκαιρίες εργασίας στην περιοχή σας.">
 <meta name="theme-color" content="#fcfaf4">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ff6629' d='M0 4h16l14 12-14 12H0l14-12z'/%3E%3C/svg%3E">
 <style>
@@ -18,7 +18,7 @@ header a,.actions a,.pill{text-decoration:none;font-weight:bold}
 .brand{gap:0;letter-spacing:-1px;font-size:21px;font-weight:1000}
 .brand svg{width:39px;margin-right:8px}
 .brand span{font-weight:400}
-nav{font-size:15px;gap:36px}
+nav{font-size:15px;gap:22px}
 nav a:hover,summary:hover{text-decoration:underline}
 .pill{display:inline-flex;justify-content:center;gap:14px;background:var(--ink);color:white;padding:13px 23px;border-radius:32px;font-size:16px;transition:transform .2s}
 .pill:hover{transform:translateY(-3px)}
@@ -35,12 +35,19 @@ p{color:var(--muted);max-width:48ch}
 .actions{flex-wrap:wrap;font-size:16px;gap:20px}
 .primary{background:var(--orange);color:#101f24}
 .art{width:100%;display:block}
-#road{animation:move 2s linear infinite}
-@keyframes move{to{stroke-dashoffset:80}}
+.team{transform-origin:50% 95%;animation:arrive .65s ease-out}
+@keyframes arrive{from{transform:translateY(16px);opacity:.5}}
+.secondary{border:1px solid var(--ink);background:transparent;color:var(--ink)}
+#jobs{background:#e2f1ec}
+#jobs p{max-width:58ch}
+#courier h2{font-size:32px}
+#courier p{max-width:68ch}
+h1{font-size:clamp(35px,4.55vw,66px)}
+
 section{padding:64px 0;border-top:1px solid var(--line)}
 h2{font-size:clamp(35px,4vw,56px)}
 h3{font-size:28px;margin:18px 0 10px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;margin-top:42px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);column-gap:5%;margin:42px 0 24px}
 article{border-top:1px solid var(--line);padding-top:23px}
 article b{font: bold 16px monospace;background:#ffddbe;padding:7px 12px;border-radius:40px}
 details{border-top:1px solid var(--line);padding:20px 0}
@@ -52,29 +59,28 @@ address a:first-child{font-size:32px;font-weight:bold;text-decoration:none;color
 footer{background:var(--ink);color:white;font-size:14px;padding-bottom:24px}
 footer details{border-color:#ffffff40;margin-top:24px}
 footer p{max-width:96ch}
-@media(max-width:940px){nav{display:none}.actions{gap:14px}.pill{padding:12px 16px}.actions a{font-size:14px}}
-@media(max-width:760px){header{height:70px;gap:6px}.brand{font-size:16px}.brand svg{width:28px;margin-right:4px}header .pill{font-size:13px;gap:6px;padding:10px}header .pill svg{width:14px}.hero,.grid{grid-template-columns:100%;gap:30px}.hero{padding:38px 0 28px}h1{font-size:clamp(38px,10vw,62px);margin:18px 0}.hero p{margin:22px 0}.art{max-width:520px;margin:auto}.row{align-items:flex-start;flex-direction:column}section{padding:40px 0}article p{margin-bottom:0}small{font-size:11px}}
+@media(max-width:1040px){nav{display:none}.actions{gap:14px}.pill{padding:12px 16px}.actions a{font-size:14px}}
+@media(max-width:760px){header{height:70px;gap:6px}.brand{font-size:16px}.brand svg{width:28px;margin-right:4px}header .pill{font-size:13px;gap:6px;padding:10px}header .pill svg{width:14px}.hero,.grid{grid-template-columns:100%;gap:30px}.hero{padding:38px 0 28px}h1{font-size:clamp(31px,9vw,59px);margin:18px 0}.hero p{margin:22px 0}.art{max-width:520px;margin:auto}.row{align-items:flex-start;flex-direction:column}section{padding:40px 0}article p{margin-bottom:0}small{font-size:11px}}
 @media(max-width:370px){header .pill svg{display:none}.brand{font-size:14px}.actions{gap:10px}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-@media(prefers-reduced-motion:reduce){#road{animation:none}.pill:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){.team{animation:none}.pill:hover{transform:none}}
 </style></head>
 <body id="top">
 <header class="wrap">
 <a class="brand" href="#top"><svg viewBox="0 0 44 32" aria-hidden="true"><path fill="#ff702e" d="M0 2h13l13 14-13 14H0l13-14zm18 0h13l13 14-13 14H18l13-14z"/></svg>NEXTSTEP<span>DIRECT</span></a>
-<nav><a href="#services">Υπηρεσίες</a><a href="#faq">Ερωτήσεις</a><a href="#contact">Επικοινωνία</a></nav>
+<nav><a href="#services">Για επιχειρήσεις</a><a href="#jobs">Για υποψηφίους</a><a href="#courier">Courier</a><a href="#contact">Επικοινωνία</a></nav>
 <a class="pill" href="tel:+306933241115"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h4l2 6-3 2q2 4 6 6l2-3 6 2v4q0 4-6 2A21 21 0 0 1 3 8Q1 2 5 2"/></svg>693 324 1115</a>
 </header>
 <main><div class="wrap hero">
-<div><small>ΥΠΗΡΕΣΙΕΣ ΚΟΥΡΙΕΡ · ΑΘΗΝΑ</small>
-<h1>Κάθε αποστολή<br>ξεκινά με<br><em>ένα βήμα.</em></h1>
-<p>Αναλαμβάνουμε την παραλαβή, τη μεταφορά και την παράδοση του δέματός σας. Πείτε μας πού θα το παραλάβουμε και πού θέλετε να φτάσει.</p>
-<div class="actions"><a class="pill primary" href="#contact">Ζητήστε προσφορά <span aria-hidden="true">↗</span></a><a href="#services">Πώς λειτουργεί ↓</a></div></div>
-<svg class="art" viewBox="0 0 600 490" role="img" aria-label="Πορτοκαλί βαν της NEXTSTEPDIRECT στους δρόμους της Αθήνας με φόντο την Ακρόπολη">
+<div><small>NEXTSTEPDIRECT · ΑΘΗΝΑ</small>
+<h1>Προσωρινή<br>απασχόληση και<br><em>στελέχωση</em><br>επιχειρήσεων</h1>
+<p>Χρειάζεστε προσωπικό για την περίοδο αιχμής ή αναζητάτε προσωρινή εργασία; Μιλήστε με την ομάδα μας στην Αθήνα.</p>
+<div class="actions"><a class="pill primary" href="#services">Ζητώ προσωπικό ↘</a><a class="pill secondary" href="#jobs">Αναζητώ εργασία ↓</a></div></div>
+<svg class="art" viewBox="0 0 600 490" role="img" aria-label="Τρεις εργαζόμενοι με φόντο την Ακρόπολη">
 <defs>
 <clipPath id="frame"><path d="M8 449V283C8 -68 592 -68 592 283V449Z"/></clipPath>
 <pattern id="windows" width="38" height="43" patternUnits="userSpaceOnUse"><path fill="#54898b" d="M8 4h17v24H8z"/><path stroke="#fff4dd" stroke-width="4" d="M1 30h32"/></pattern>
 <g id="tree"><path stroke="#14353b" stroke-width="5" d="M0 0v-70"/><ellipse cy="-65" rx="14" ry="55" fill="#226261"/></g>
-<g id="wheel"><circle r="35" fill="#112c37"/><circle r="19" fill="#efeee0"/><circle r="10" fill="#64848b"/><circle r="4" fill="#112c37"/></g>
 </defs>
 <g clip-path="url(#frame)">
 <path fill="#b9e2e2" d="M0 0h600v450H0z"/>
@@ -87,37 +93,56 @@ footer p{max-width:96ch}
 <path fill="#fff1d2" d="M84 256h104v130H84zm270-23h99v156h-99z"/>
 <path fill="url(#windows)" d="M0 213h118v40H80v124H0zm90 49h99v130H90zm269-25h90v145h-90zm137-30h104v172H496z"/>
 <use href="#tree" x="48" y="370"/><use href="#tree" x="79" y="401"/><use href="#tree" x="553" y="365"/>
-<path fill="#30545a" d="M0 394h600v60H0z"/><path id="road" stroke="#fff5df" stroke-width="5" stroke-dasharray="48 32" d="M0 432h600"/>
 </g>
-<path d="M74 224C45 36 347 -57 496 124" stroke="#112c37" stroke-width="3" stroke-dasharray="7 9" fill="none"/>
-<circle cx="74" cy="224" r="8" fill="#ff702e" stroke="#112c37" stroke-width="4"/>
-<path fill="#ff702e" stroke="#112c37" stroke-width="4" d="M497 148q-33-36-33-57a33 33 0 1 1 66 0q0 21-33 57z"/><circle cx="497" cy="91" r="12" fill="#fff6e2"/>
-<g id="van">
-<ellipse cx="314" cy="411" rx="215" ry="9" fill="#102c37" opacity=".58"/>
-<g stroke="#112c37" stroke-width="5" stroke-linejoin="round"><path fill="#ff762e" d="M114 375V260q0-24 24-24h223q23 0 23 23v117z"/><path fill="#ff8c40" d="M384 267h54q15 0 22 13l31 48 31 12q9 3 9 18v24H384z"/>
-<path fill="#244751" d="M401 281h43l30 46h-73z"/></g>
-<path fill="#8ec6c6" d="M406 286h33l22 36h-55z"/><path fill="#d2f0e9" d="M412 286h13l19 36h-13z"/>
-<path fill="#112c37" d="M105 371h431v17H105zm296-33h18v5h-18z"/>
-<path fill="#fff1d2" d="M511 347h17v13h-17zM121 251h245v4H121z"/>
-<path fill="#c13e19" d="M116 329h12v31h-12z"/>
-<path fill="#fff5df" d="M148 284h15l19 21-19 21h-15l19-21zm20 0h15l19 21-19 21h-15l19-21z"/>
-<text x="209" y="312" font-size="18" font-weight="900" letter-spacing="-1" fill="#112c37">NEXTSTEP<tspan font-weight="400">DIRECT</tspan></text>
-<use href="#wheel" x="186" y="378"/><use href="#wheel" x="455" y="378"/>
+<ellipse cx="300" cy="447" rx="283" ry="14" fill="#112c37" opacity=".14"/>
+<g class="team" stroke="#112c37" stroke-width="4" stroke-linejoin="round">
+<!-- Warehouse worker -->
+<path fill="#185960" d="M37 447l10-92q4-37 85-46h43q70 12 74 53l10 85z"/>
+<path fill="#ff9636" d="M89 322l34-12 29 83 28-83 34 12-10 125H99z"/>
+<path stroke="#fff1d2" stroke-width="12" d="M98 398h105"/>
+<path fill="#b86c49" d="M128 288v34l24 23 22-23v-38z"/>
+<path fill="#ba704c" d="M108 247q-23-6-10 20l10 6q14 41 44 39 36-2 41-60v-36h-85z"/>
+<path fill="#112c37" d="M104 237l16 30 3-33h67v-15h-86zM120 275q40 27 72-3-5 46-43 42-26-5-29-39"/>
+<path fill="#ffaf32" d="M93 231q2-52 53-52t52 52zM87 228h124v12H87z"/>
+<path fill="none" stroke-linecap="round" d="M142 187v23m-24-16-3 15m55-15 4 15"/>
+<path stroke-width="7" stroke-linecap="round" d="M142 255v2m33-2v2"/>
+<path stroke="white" fill="none" d="M148 289q10 6 19-1"/>
+<!-- Office worker -->
+<path fill="#112c37" d="M392 346q34-50 24-105-2-65 59-65 55 0 54 74 0 55 32 91z"/>
+<path fill="#fff5df" d="M356 447l27-98q7-23 72-40h40q65 12 69 44l14 94z"/>
+<path fill="#e29368" d="M451 273v43l24 40 22-39v-46z"/>
+<path fill="#f3aa7a" d="M432 233q30-6 49-30 6 28 34 36 20-8 9 18l-11 6q-8 40-40 41-38-4-41-71z"/>
+<path stroke-width="7" stroke-linecap="round" d="M451 249v2m33-2v2"/>
+<path fill="none" d="M456 276q12 11 23-1M443 311l-17 35 28-5 21 15 24-15 24 6-16-33m-32 42v90"/>
+<path fill="#257674" d="M452 447l20-67h81l-20 67z"/>
+<circle cx="504" cy="412" r="5" fill="#fff" stroke="none"/>
+<!-- Team member in the foreground -->
+<path fill="#ff702e" d="M182 450l11-89q5-45 89-58h40q74 7 87 56l10 91z"/>
+<path fill="#844630" d="M274 270v45q25 40 56 0v-45z"/>
+<path fill="#99543c" d="M250 230q-24-1-11 27l13 6q6 43 50 44 36-1 48-44 24-14 9-30l-11 1v-49h-96z"/>
+<path fill="#112c37" d="M250 235q-29-13-14-38-14-22 12-32 3-28 33-19 20-23 41-2 29-8 34 22 30 14 8 37 7 21-16 32l-7-40q-36 19-79 4z"/>
+<path stroke-linecap="round" stroke-width="8" d="M280 242v3m42-3v3"/>
+<path fill="none" stroke="#fff4dd" d="M286 275q15 15 31-2"/>
+<path fill="#112c37" d="M272 301l30 32-32 21-17-47zm59 0-29 32 31 21 17-47z"/>
+<path d="M302 333v39m-62 78-6-48m127 48 5-48" fill="none"/>
+<path fill="#fff4dd" stroke="none" d="M326 371h10l10 11-10 11h-10l10-11zm14 0h10l10 11-10 11h-10l10-11z"/>
 </g></svg></div>
-<section id="services" class="wrap"><small>ΥΠΗΡΕΣΙΕΣ</small><h2>Η διαδρομή του δέματος</h2>
+<section class="wrap" id="services"><small>ΓΙΑ ΕΠΙΧΕΙΡΗΣΕΙΣ</small><h2>Χρειάζεστε προσωπικό;</h2>
+<p>Για να συζητήσουμε τις ανάγκες της επιχείρησής σας, στείλτε μας τρεις βασικές πληροφορίες.</p>
 <div class="grid">
-<article><b>01</b><h3>Παραλαβή</h3><p>Μας δίνετε τη διεύθυνση παραλαβής και συμφωνούμε πότε θα περάσουμε για το δέμα σας.</p></article>
-<article><b>02</b><h3>Μεταφορά</h3><p>Παραλαμβάνουμε το συσκευασμένο δέμα και το μεταφέρουμε προς τη διεύθυνση που μας δώσατε.</p></article>
-<article><b>03</b><h3>Παράδοση</h3><p>Παραδίδουμε το δέμα στον παραλήπτη. Για ειδικές οδηγίες πρόσβασης, ενημερώστε μας πριν από την παραλαβή.</p></article>
-</div></section>
-<section class="wrap" id="faq"><small>ΣΥΧΝΕΣ ΕΡΩΤΗΣΕΙΣ</small><h2>Πριν από την αποστολή</h2>
-<details><summary>Πώς θα μάθω το κόστος;</summary><p>Πείτε μας τις περιοχές παραλαβής και παράδοσης, τον αριθμό των δεμάτων, τις διαστάσεις και το βάρος τους. Συμπεριλάβετε και την επιθυμητή ημερομηνία παράδοσης.</p><a href="#contact">Επικοινωνία για προσφορά ↗</a></details>
-<details><summary>Εξυπηρετείτε την περιοχή μου;</summary><p>Καλέστε μας στο <a href="tel:+306933241115">693 324 1115</a> με τους δύο ταχυδρομικούς κώδικες για να ελέγξουμε τη διαδρομή και τον χρόνο παράδοσης.</p></details>
-<details><summary>Τι χρειάζεται για τακτικές αποστολές επιχείρησης;</summary><p>Στείλτε μας τον εκτιμώμενο αριθμό αποστολών ανά εβδομάδα, το είδος των δεμάτων και τους συνήθεις προορισμούς για να συζητήσουμε τη συνεργασία.</p></details>
-<details><summary>Πού απευθύνομαι για θέματα προσωρινής απασχόλησης;</summary><p>Για πληροφορίες σχετικά με τις προσωρινές ανάγκες στελέχωσης της επιχείρησής σας, <a href="mailto:nextstepdirect78@gmail.com?subject=Στελέχωση">στείλτε μας email</a> με την ειδικότητα και τη διάρκεια που σας ενδιαφέρει.</p></details>
-</section>
-<section id="contact"><div class="wrap row"><div><small>ΕΠΙΚΟΙΝΩΝΙΑ</small><h2>Πού πάει το δέμα σας;</h2>
-<a class="pill primary" href="mailto:nextstepdirect78@gmail.com?subject=Αίτημα%20προσφοράς&amp;body=Παραλαβή%20από%3A%20%0D%0AΠαράδοση%20σε%3A%20%0D%0AΔέματα%20και%20βάρος%3A%20%0D%0AΔιαστάσεις%3A%20%0D%0AΕπιθυμητή%20ημερομηνία%3A%20">Ανοίξτε αίτημα σε email ↗</a></div>
+<article><b>01</b><h3>Ειδικότητα</h3><p>Πόσα άτομα χρειάζεστε; Περιγράψτε τα καθήκοντα και την εμπειρία που απαιτεί η θέση.</p></article>
+<article><b>02</b><h3>Τόπος και ωράριο</h3><p>Αναφέρετε την περιοχή εργασίας, τις ημέρες απασχόλησης και τις ώρες κάθε βάρδιας.</p></article>
+<article><b>03</b><h3>Διάρκεια</h3><p>Πότε χρειάζεστε το προσωπικό και για πόσο διάστημα; Μια εκτίμηση αρκεί για την πρώτη συζήτηση.</p></article>
+</div>
+<a class="pill primary" href="mailto:nextstepdirect78@gmail.com?subject=%CE%91%CE%AF%CF%84%CE%B7%CE%BC%CE%B1%20%CF%80%CF%81%CE%BF%CF%83%CF%89%CF%81%CE%B9%CE%BD%CE%AE%CF%82%20%CF%83%CF%84%CE%B5%CE%BB%CE%AD%CF%87%CF%89%CF%83%CE%B7%CF%82&amp;body=%CE%95%CF%80%CE%B9%CF%87%CE%B5%CE%AF%CF%81%CE%B7%CF%83%CE%B7%3A%20%0D%0A%CE%95%CE%B9%CE%B4%CE%B9%CE%BA%CF%8C%CF%84%CE%B7%CF%84%CE%B1%20%CE%BA%CE%B1%CE%B9%20%CE%B1%CF%81%CE%B9%CE%B8%CE%BC%CF%8C%CF%82%20%CE%B1%CF%84%CF%8C%CE%BC%CF%89%CE%BD%3A%20%0D%0A%CE%A0%CE%B5%CF%81%CE%B9%CE%BF%CF%87%CE%AE%20%CE%BA%CE%B1%CE%B9%20%CF%89%CF%81%CE%AC%CF%81%CE%B9%CE%BF%3A%20%0D%0A%CE%88%CE%BD%CE%B1%CF%81%CE%BE%CE%B7%20%CE%BA%CE%B1%CE%B9%20%CE%B4%CE%B9%CE%AC%CF%81%CE%BA%CE%B5%CE%B9%CE%B1%3A%20">Στείλτε αίτημα με email ↗</a></section>
+<section id="jobs"><div class="wrap row"><div><small>ΓΙΑ ΥΠΟΨΗΦΙΟΥΣ</small><h2>Αναζητάτε εργασία;</h2>
+<p>Γράψτε μας ποια ειδικότητα σας ενδιαφέρει, σε ποια περιοχή μπορείτε να εργαστείτε και ποιες ώρες είστε διαθέσιμοι. Ρωτήστε μας για θέσεις που ταιριάζουν στο πρόγραμμά σας.</p>
+<p>Για την πρώτη επικοινωνία δεν χρειάζονται αριθμοί ταυτότητας, ΑΦΜ ή τραπεζικά στοιχεία.</p></div>
+<a class="pill primary" href="mailto:nextstepdirect78@gmail.com?subject=%CE%95%CE%BD%CE%B4%CE%B9%CE%B1%CF%86%CE%AD%CF%81%CE%BF%CE%BD%20%CE%B3%CE%B9%CE%B1%20%CF%80%CF%81%CE%BF%CF%83%CF%89%CF%81%CE%B9%CE%BD%CE%AE%20%CE%B5%CF%81%CE%B3%CE%B1%CF%83%CE%AF%CE%B1&amp;body=%CE%95%CE%B9%CE%B4%CE%B9%CE%BA%CF%8C%CF%84%CE%B7%CF%84%CE%B1%3A%20%0D%0A%CE%95%CE%BC%CF%80%CE%B5%CE%B9%CF%81%CE%AF%CE%B1%3A%20%0D%0A%CE%A0%CE%B5%CF%81%CE%B9%CE%BF%CF%87%CE%AE%3A%20%0D%0A%CE%94%CE%B9%CE%B1%CE%B8%CE%B5%CF%83%CE%B9%CE%BC%CF%8C%CF%84%CE%B7%CF%84%CE%B1%3A%20">Εκδήλωση ενδιαφέροντος με email ↗</a></div></section>
+<section id="courier" class="wrap"><small>ΠΡΟΣΘΕΤΗ ΥΠΗΡΕΣΙΑ</small><h2>Ταχυδρομικές υπηρεσίες και courier</h2>
+<p>Αναλαμβάνουμε επίσης την παραλαβή, τη μεταφορά και την παράδοση δεμάτων. Για προσφορά, αναφέρετε τη διαδρομή, το βάρος και τις διαστάσεις του δέματος.</p>
+<a class="pill primary" href="mailto:nextstepdirect78@gmail.com?subject=%CE%A0%CF%81%CE%BF%CF%83%CF%86%CE%BF%CF%81%CE%AC%20%CE%B3%CE%B9%CE%B1%20%CE%B1%CF%80%CE%BF%CF%83%CF%84%CE%BF%CE%BB%CE%AE%20%CE%B4%CE%AD%CE%BC%CE%B1%CF%84%CE%BF%CF%82&amp;body=%CE%A0%CE%B1%CF%81%CE%B1%CE%BB%CE%B1%CE%B2%CE%AE%20%CE%B1%CF%80%CF%8C%3A%20%0D%0A%CE%A0%CE%B1%CF%81%CE%AC%CE%B4%CE%BF%CF%83%CE%B7%20%CF%83%CE%B5%3A%20%0D%0A%CE%92%CE%AC%CF%81%CE%BF%CF%82%20%CE%BA%CE%B1%CE%B9%20%CE%B4%CE%B9%CE%B1%CF%83%CF%84%CE%AC%CF%83%CE%B5%CE%B9%CF%82%3A%20%0D%0A%CE%97%CE%BC%CE%B5%CF%81%CE%BF%CE%BC%CE%B7%CE%BD%CE%AF%CE%B1%3A%20">Ζητήστε προσφορά με email ↗</a></section>
+<section id="contact"><div class="wrap row"><div><small>ΕΠΙΚΟΙΝΩΝΙΑ</small><h2>Μιλήστε μαζί μας</h2></div>
 <address><a href="tel:+306933241115">693 324 1115</a><a href="mailto:nextstepdirect78@gmail.com">nextstepdirect78@gmail.com</a>
 <a href="https://www.google.com/maps/search/?api=1&amp;query=Γερανίου+47+104+31+Αθήνα" target="_blank" rel="noopener noreferrer">Γερανίου 47, 104 31 Αθήνα ↗</a></address></div></section></main>
 <footer><div class="wrap"><div class="row"><strong>NEXTSTEPDIRECT Μονοπρόσωπη ΙΚΕ</strong><a href="#top">Πίσω στην αρχή ↑</a></div>
@@ -126,14 +151,4 @@ footer p{max-width:96ch}
 <p>Αν μας καλέσετε ή μας γράψετε, χρησιμοποιούμε τα στοιχεία σας για να απαντήσουμε και να προετοιμάσουμε τη συνεργασία (άρθρο 6 παρ. 1 β και στ ΓΚΠΔ). Το email παρέχεται από την Google, οπότε δεδομένα μπορεί να διαβιβαστούν εκτός ΕΕ. Τα διατηρούμε όσο χρειάζεται για το αίτημα ή τη συνεργασία, εκτός αν ο νόμος απαιτεί περισσότερο.</p>
 <p>Έχετε δικαίωμα πρόσβασης, διόρθωσης, διαγραφής, περιορισμού, φορητότητας και εναντίωσης. Μπορείτε να υποβάλετε καταγγελία στην Αρχή Προστασίας Δεδομένων (dpa.gr).</p></details>
 </div></footer>
-<script>
-const van=document.getElementById('van');
-const reduced=matchMedia('(prefers-reduced-motion: reduce)');
-function drive(){
-  const distance=Math.min(48,Math.max(0,scrollY)*0.15);
-  van.setAttribute('transform','translate('+(reduced.matches?0:distance)+',0)');
-}
-addEventListener('scroll',drive,{passive:true});
-reduced.addEventListener('change',drive);
-drive();
-</script></body></html>
+</body></html>
